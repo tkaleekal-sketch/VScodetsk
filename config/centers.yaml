@@ -1,0 +1,19 @@
+centers:
+  - code: ALUA-TX1
+    name: University of Alabama Hospital
+    active: true
+  - code: GAEM-TX1
+    name: Emory University Hospital
+    active: true
+  - code: FLFH-TX1
+    name: AdventHealth Orlando
+    active: true
+  - code: FLTG-TX1
+    name: Tampa General
+    active: true
+  - code: FLUF-TX1
+    name: UF Health Shands Hospital
+    active: true
+  - code: FLSL-TX1
+    name: Mayo Clinic Hospital
+    active: true
